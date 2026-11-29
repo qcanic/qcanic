@@ -1,4 +1,4 @@
-### Hi there 👋
+### Hi, I'm Qiu Can. 👋
 
 [中文主页](https://qcanic.github.io/zh/) · [English homepage](https://qcanic.github.io/)
 
