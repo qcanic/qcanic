@@ -1,5 +1,7 @@
 ### Hi there 👋
 
+[中文主页](https://qcanic.github.io/zh/) · [English homepage](https://qcanic.github.io/)
+
 <!--
 **qcanic/qcanic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
